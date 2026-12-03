@@ -79,11 +79,11 @@ Hi, I'm **Bảo Châu (Pandora)**. I'm fascinated by **the architecture of compu
 
 <!-- WEATHER:START -->
 <table align="center">
-<tr><th align="center">Date</th><td align="center">02/12/2026</td><td align="center">03/12/2026</td><td align="center">04/12/2026</td></tr>
+<tr><th align="center">Date</th><td align="center">03/12/2026</td><td align="center">04/12/2026</td><td align="center">05/12/2026</td></tr>
 <tr><th align="center">Weather</th><td align="center"><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png" width="48" alt=""></td><td align="center"><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png" width="48" alt=""></td><td align="center"><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png" width="48" alt=""></td></tr>
 <tr><th align="center">Condition</th><td align="center">Patchy rain nearby</td><td align="center">Patchy rain nearby</td><td align="center">Patchy rain nearby</td></tr>
-<tr><th align="center">Temperature</th><td align="center">24.5 - 27.7 °C</td><td align="center">24.1 - 26.8 °C</td><td align="center">24.1 - 27.2 °C</td></tr>
-<tr><th align="center">Wind</th><td align="center">21.6 kph</td><td align="center">19.1 kph</td><td align="center">14.8 kph</td></tr>
+<tr><th align="center">Temperature</th><td align="center">24.4 - 27.3 °C</td><td align="center">24.1 - 27.4 °C</td><td align="center">24.3 - 27.5 °C</td></tr>
+<tr><th align="center">Wind</th><td align="center">20.2 kph</td><td align="center">15.8 kph</td><td align="center">10.1 kph</td></tr>
 </table>
 <!-- WEATHER:END -->
 
