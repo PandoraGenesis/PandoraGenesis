@@ -82,8 +82,8 @@ Hi, I'm **Bảo Châu (Pandora)**. I'm fascinated by **the architecture of compu
 <tr><th align="center">Date</th><td align="center">20/12/2026</td><td align="center">21/12/2026</td><td align="center">22/12/2026</td></tr>
 <tr><th align="center">Weather</th><td align="center"><img src="https://cdn.weatherapi.com/weather/64x64/day/296.png" width="48" alt=""></td><td align="center"><img src="https://cdn.weatherapi.com/weather/64x64/day/353.png" width="48" alt=""></td><td align="center"><img src="https://cdn.weatherapi.com/weather/64x64/day/353.png" width="48" alt=""></td></tr>
 <tr><th align="center">Condition</th><td align="center">Light rain</td><td align="center">Light rain shower</td><td align="center">Light rain shower</td></tr>
-<tr><th align="center">Temperature</th><td align="center">22.1 - 26.3 °C</td><td align="center">21.8 - 23.3 °C</td><td align="center">22.4 - 25.5 °C</td></tr>
-<tr><th align="center">Wind</th><td align="center">40.0 kph</td><td align="center">32.4 kph</td><td align="center">26.3 kph</td></tr>
+<tr><th align="center">Temperature</th><td align="center">21.9 - 25.7 °C</td><td align="center">21.6 - 23.2 °C</td><td align="center">22.3 - 25.4 °C</td></tr>
+<tr><th align="center">Wind</th><td align="center">39.6 kph</td><td align="center">33.5 kph</td><td align="center">25.6 kph</td></tr>
 </table>
 <!-- WEATHER:END -->
 
