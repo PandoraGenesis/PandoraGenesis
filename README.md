@@ -80,10 +80,10 @@ Hi, I'm **Bảo Châu (Pandora)**. I'm fascinated by **the architecture of compu
 <!-- WEATHER:START -->
 <table align="center">
 <tr><th align="center">Date</th><td align="center">25/12/2026</td><td align="center">26/12/2026</td><td align="center">27/12/2026</td></tr>
-<tr><th align="center">Weather</th><td align="center"><img src="https://cdn.weatherapi.com/weather/64x64/day/353.png" width="48" alt=""></td><td align="center"><img src="https://cdn.weatherapi.com/weather/64x64/day/353.png" width="48" alt=""></td><td align="center"><img src="https://cdn.weatherapi.com/weather/64x64/day/353.png" width="48" alt=""></td></tr>
-<tr><th align="center">Condition</th><td align="center">Light rain shower</td><td align="center">Light rain shower</td><td align="center">Light rain shower</td></tr>
-<tr><th align="center">Temperature</th><td align="center">23.5 - 26.5 °C</td><td align="center">21.6 - 24.2 °C</td><td align="center">21.1 - 23.2 °C</td></tr>
-<tr><th align="center">Wind</th><td align="center">26.6 kph</td><td align="center">39.2 kph</td><td align="center">36.4 kph</td></tr>
+<tr><th align="center">Weather</th><td align="center"><img src="https://cdn.weatherapi.com/weather/64x64/day/353.png" width="48" alt=""></td><td align="center"><img src="https://cdn.weatherapi.com/weather/64x64/day/353.png" width="48" alt=""></td><td align="center"><img src="https://cdn.weatherapi.com/weather/64x64/day/266.png" width="48" alt=""></td></tr>
+<tr><th align="center">Condition</th><td align="center">Light rain shower</td><td align="center">Light rain shower</td><td align="center">Light drizzle</td></tr>
+<tr><th align="center">Temperature</th><td align="center">23.5 - 26.3 °C</td><td align="center">21.5 - 23.9 °C</td><td align="center">21.1 - 22.8 °C</td></tr>
+<tr><th align="center">Wind</th><td align="center">30.2 kph</td><td align="center">40.3 kph</td><td align="center">36.7 kph</td></tr>
 </table>
 <!-- WEATHER:END -->
 
