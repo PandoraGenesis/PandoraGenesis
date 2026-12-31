@@ -79,11 +79,11 @@ Hi, I'm **Bảo Châu (Pandora)**. I'm fascinated by **the architecture of compu
 
 <!-- WEATHER:START -->
 <table align="center">
-<tr><th align="center">Date</th><td align="center">31/12/2026</td><td align="center">01/01/2027</td><td align="center">02/01/2027</td></tr>
-<tr><th align="center">Weather</th><td align="center"><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png" width="48" alt=""></td><td align="center"><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png" width="48" alt=""></td><td align="center"><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png" width="48" alt=""></td></tr>
-<tr><th align="center">Condition</th><td align="center">Patchy rain nearby</td><td align="center">Patchy rain nearby</td><td align="center">Patchy rain nearby</td></tr>
-<tr><th align="center">Temperature</th><td align="center">21.5 - 27.0 °C</td><td align="center">23.2 - 26.4 °C</td><td align="center">22.5 - 25.6 °C</td></tr>
-<tr><th align="center">Wind</th><td align="center">10.4 kph</td><td align="center">19.1 kph</td><td align="center">21.6 kph</td></tr>
+<tr><th align="center">Date</th><td align="center">01/01/2027</td><td align="center">02/01/2027</td><td align="center">03/01/2027</td></tr>
+<tr><th align="center">Weather</th><td align="center"><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png" width="48" alt=""></td><td align="center"><img src="https://cdn.weatherapi.com/weather/64x64/day/353.png" width="48" alt=""></td><td align="center"><img src="https://cdn.weatherapi.com/weather/64x64/day/353.png" width="48" alt=""></td></tr>
+<tr><th align="center">Condition</th><td align="center">Patchy rain nearby</td><td align="center">Light rain shower</td><td align="center">Light rain shower</td></tr>
+<tr><th align="center">Temperature</th><td align="center">23.4 - 26.5 °C</td><td align="center">22.7 - 25.4 °C</td><td align="center">22.5 - 24.6 °C</td></tr>
+<tr><th align="center">Wind</th><td align="center">22.0 kph</td><td align="center">22.0 kph</td><td align="center">23.4 kph</td></tr>
 </table>
 <!-- WEATHER:END -->
 
